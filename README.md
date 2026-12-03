@@ -1,35 +1,36 @@
+# Cloud Security Projects ☁️🔐
 
-# Cloud Security Projects
+This repository contains my hands-on practice and projects in Cloud Security.
 
-Welcome to my Cloud Security portfolio.
+I'm currently exploring AWS and Azure, learning how cloud services work and how to secure them through practical labs and projects.
 
-I am learning and building hands-on projects focused on AWS, Azure and Cloud Security.
+## What I'm Learning
 
-## Learning Focus
-- AWS Security
-- Azure Security
+- AWS Cloud Security
+- Microsoft Azure Security
 - Identity and Access Management (IAM)
-- S3 Security
-- CloudTrail and Security Monitoring
-- GuardDuty and Security Hub
+- S3 Bucket Security
+- CloudTrail & Security Monitoring
+- GuardDuty & Security Hub
 - Cloud Misconfiguration Detection
 
-## Projects
-Projects will be added here as I build and complete them.
+## Hands-on Practice
 
-## Practical Labs
-- AWS Security Labs
-- Azure Security Labs
-- IAM Security Labs
-- Cloud Security Monitoring
+- Securing AWS resources
+- Configuring IAM users, roles and policies
+- Monitoring cloud activity and security events
+- Identifying common cloud security misconfigurations
+- Exploring Azure security features
 
 ## Tools & Technologies
+
 - Amazon Web Services (AWS)
 - Microsoft Azure
 - Linux
 - Python
-- Git and GitHub
+- Git & GitHub
 
-## Goal
-To develop practical Cloud Security skills and build security-focused solutions for cloud environments.
+## Projects
+
+I'll add my projects, lab exercises, configurations and findings here as I work through them.
 
